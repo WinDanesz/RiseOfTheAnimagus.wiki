@@ -2,8 +2,7 @@
 
 ## Welcome to the official Rise of the Animagus wiki!
 
-Mo' Spells is a Minecraft version 1.12.2 modification that adds magical content to your game.
-This mod is a spell pack addon for [Electroblob's Wizardry](https://www.curseforge.com/minecraft/mc-mods/electroblobs-wizardry), adding spells and artefacts based on the [Morph](https://www.curseforge.com/minecraft/mc-mods/morph) mod. 
+This spell pack creates an integration between [Electroblob's Wizardry](https://www.curseforge.com/minecraft/mc-mods/electroblobs-wizardry) and the [Morph mod](https://www.curseforge.com/minecraft/mc-mods/morph) by adding over 21 new spells and 11 unique artefacts which are related to the Morph mod. This includes powerful transformation spells, combat spells, new creature summon spells, and more! You can also become a lich, and bend the world to your will!
 
 ***
 
