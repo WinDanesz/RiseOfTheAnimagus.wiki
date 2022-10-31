@@ -10,7 +10,7 @@
 
 ~ The Wizard's Handbook
 
-Rise of the Animagus currently adds 11 artefacts. These items can be found [the same way](https://github.com/Electroblob77/Wizardry/wiki/Artefacts#obtaining) you can find default artefacts in Wizardry. For more info about the artefact items, refer to [Electroblob's Wiki](https://github.com/Electroblob77/Wizardry/wiki/Artefacts).
+Rise of the Animagus currently adds 10 artefacts. These items can be found [the same way](https://github.com/Electroblob77/Wizardry/wiki/Artefacts#obtaining) you can find default artefacts in Wizardry. For more info about the artefact items, refer to [Electroblob's Wiki](https://github.com/Electroblob77/Wizardry/wiki/Artefacts).
 
 ## List of Artefacts
 
@@ -29,7 +29,7 @@ Rise of the Animagus currently adds 11 artefacts. These items can be found [the 
 ### Charms
 | Icon | Name | Rarity | Effect description |
 |---|---|---|---|
-| ![](https://raw.githubusercontent.com/WinDanesz/RiseOfTheAnimagus/1.12.2/src/main/resources/assets/morphspellpack/textures/items/charm_bottled_shadow.png) | Bottled Shadow | Eipic | Sprinting turns you into a shadow for a brief moment |
+| ![](https://raw.githubusercontent.com/WinDanesz/RiseOfTheAnimagus/1.12.2/src/main/resources/assets/morphspellpack/textures/items/charm_bottled_shadow.png) | Bottled Shadow | Epic | Sprinting turns you into a shadow for a brief moment |
 | ![](https://raw.githubusercontent.com/WinDanesz/RiseOfTheAnimagus/1.12.2/src/main/resources/assets/morphspellpack/textures/items/charm_druid_stone.png) | Druid Stone | Rare | Allows transforming into a creature when used. Right-Click to see what it is bound to (random) |
 | ![](https://raw.githubusercontent.com/WinDanesz/RiseOfTheAnimagus/1.12.2/src/main/resources/assets/morphspellpack/textures/items/charm_lich_tome.png) | Lich Tome | Rare | Describes how the lich ritual works and allows performing it |
 | ![](https://raw.githubusercontent.com/WinDanesz/RiseOfTheAnimagus/1.12.2/src/main/resources/assets/morphspellpack/textures/items/charm_phoenix_feather.png) | Phoenix Feather | Epic | Reborn in flames as a phoenix when you die. 60 minutes cooldown |
