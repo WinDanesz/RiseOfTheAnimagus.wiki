@@ -1,4 +1,3 @@
-A spell added by Rise of the Animagus
 | Ice Wraith Transformation |![](https://github.com/WinDanesz/RiseOfTheAnimagus/blob/1.12.2/src/main/resources/assets/morphspellpack/textures/spells/ice_wraith_form.png)|
 |---|---|
 | Tier | Advanced |

@@ -1,4 +1,3 @@
-A spell added by Rise of the Animagus
 | Skinchanger |![](https://github.com/WinDanesz/RiseOfTheAnimagus/blob/1.12.2/src/main/resources/assets/morphspellpack/textures/spells/skinchanger.png)|
 |---|---|
 | Tier | Master |

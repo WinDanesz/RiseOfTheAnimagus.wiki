@@ -1,4 +1,3 @@
-A spell added by Rise of the Animagus
 | Shape Lock |![](https://github.com/WinDanesz/RiseOfTheAnimagus/blob/1.12.2/src/main/resources/assets/morphspellpack/textures/spells/shape_lock.png)|
 |---|---|
 | Tier | Advanced |
