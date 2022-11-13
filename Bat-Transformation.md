@@ -1,0 +1,13 @@
+| Bat Transformation |![](https://github.com/WinDanesz/RiseOfTheAnimagus/blob/1.12.2/src/main/resources/assets/morphspellpack/textures/spells/bat_form.png)|
+|---|---|
+| Tier | Advanced |
+| Element | Necromancy |
+| Type | Transformation |
+| Mana Cost | 50 |
+| Continuous | No |
+| Cast by wizards | Yes |
+| Cast by dispensers | Yes |
+| ID | `morphspellpack:bat_form` |
+| Metadata | 1 |
+## Description
+_Transform into a Bat for 12 seconds._

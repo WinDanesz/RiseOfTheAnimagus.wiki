@@ -1,0 +1,13 @@
+| Creeper Transformation |![](https://github.com/WinDanesz/RiseOfTheAnimagus/blob/1.12.2/src/main/resources/assets/morphspellpack/textures/spells/creeper_form.png)|
+|---|---|
+| Tier | Advanced |
+| Element | Necromancy |
+| Type | Transformation |
+| Mana Cost | 50 |
+| Continuous | No |
+| Cast by wizards | Yes |
+| Cast by dispensers | Yes |
+| ID | `morphspellpack:creeper_form` |
+| Metadata | 8 |
+## Description
+_Transform into a Creeper for 12 seconds, gaining the ability to self-detonate._
