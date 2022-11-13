@@ -1,3 +1,4 @@
+A spell added by Rise of the Animagus
 | Shadow Wraith Transformation |![](https://github.com/WinDanesz/RiseOfTheAnimagus/blob/1.12.2/src/main/resources/assets/morphspellpack/textures/spells/shadow_wraith_form.png)|
 |---|---|
 | Tier | Master |
