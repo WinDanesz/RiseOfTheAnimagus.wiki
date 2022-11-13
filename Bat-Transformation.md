@@ -1,3 +1,4 @@
+A spell added by Rise of the Animagus
 | Bat Transformation |![](https://github.com/WinDanesz/RiseOfTheAnimagus/blob/1.12.2/src/main/resources/assets/morphspellpack/textures/spells/bat_form.png)|
 |---|---|
 | Tier | Advanced |

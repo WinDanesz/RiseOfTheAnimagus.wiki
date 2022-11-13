@@ -1,3 +1,4 @@
+A spell added by Rise of the Animagus
 | Soul Conjuration |![](https://github.com/WinDanesz/RiseOfTheAnimagus/blob/1.12.2/src/main/resources/assets/morphspellpack/textures/spells/soul_conjuration.png)|
 |---|---|
 | Tier | Master |

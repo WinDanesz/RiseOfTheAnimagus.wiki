@@ -1,3 +1,4 @@
+A spell added by Rise of the Animagus
 | Spider Transformation |![](https://github.com/WinDanesz/RiseOfTheAnimagus/blob/1.12.2/src/main/resources/assets/morphspellpack/textures/spells/spider_form.png)|
 |---|---|
 | Tier | Apprentice |

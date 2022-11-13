@@ -1,3 +1,4 @@
+A spell added by Rise of the Animagus
 | Storm Elemental Transformation |![](https://github.com/WinDanesz/RiseOfTheAnimagus/blob/1.12.2/src/main/resources/assets/morphspellpack/textures/spells/lightning_wraith_form.png)|
 |---|---|
 | Tier | Advanced |
